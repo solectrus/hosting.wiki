@@ -4,7 +4,7 @@ Seit Version v0.15 unterstützt SOLECTRUS die Visualisierung des Stromverbrauchs
 
 Die Anbindung kann entweder per [MQTT-Collector](https://github.com/solectrus/mqtt-collector) oder per [Shelly-Collector](https://github.com/solectrus/shelly-collector) erfolgen.
 
-Die folgende Anleitung erklärt, wie die Wärmepumpe in eine **bestehende** Installation von SOLECTRUS integriert werden kann. Sie setzt voraus, dass SOLECTRUS bereits installiert und in Betrieb ist. Für eine Erstinstallation ist es hingegen besser, den [Konfigurator](https://solectrus.de/faq/installation/) zu verwenden.
+Die folgende Anleitung erklärt, wie die Wärmepumpe in eine **bestehende** Installation von SOLECTRUS integriert werden kann und ist eine Zusammenfassung der Ergebnisse aus der [Beta-Testphase](https://github.com/orgs/solectrus/discussions/2861). Sie setzt voraus, dass SOLECTRUS bereits installiert und in Betrieb ist. Für eine Erstinstallation ist es hingegen besser, den [Konfigurator](https://solectrus.de/faq/installation/) zu verwenden.
 
 
 ## 0. MQTT-Broker vorbereiten (nur bei MQTT-Verwendung)
