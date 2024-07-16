@@ -1,4 +1,4 @@
-# Integration einer Wärmepumpe
+# Bestehende Installation erweitern
 
 Seit Version v0.15 unterstützt SOLECTRUS die Visualisierung des Stromverbrauchs einer Wärmepumpe. Dazu wird der Stromverbrauch der Wärmepumpe aus dem Hausverbrauch herausgerechnet und separat dargestellt. In der [Live-Demo](https://demo.solectrus.de/heatpump_power/day) ist das zu sehen.
 
