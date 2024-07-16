@@ -7,7 +7,7 @@ Die Anbindung erfolgt per [MQTT-Collector](https://github.com/solectrus/mqtt-col
 Die folgende Anleitung erklärt, wie die Wallbox in eine **bestehende** Installation von SOLECTRUS integriert werden kann und ist eine Zusammenfassung der Ergebnisse aus der [Beta-Testphase](https://github.com/orgs/solectrus/discussions/2865). Sie setzt voraus, dass SOLECTRUS bereits installiert und in Betrieb ist. Für eine Erstinstallation ist es hingegen besser, den [Konfigurator](https://solectrus.de/faq/installation/) zu verwenden.
 
 
-## 0. MQTT-Broker vorbereiten (nur bei MQTT-Verwendung)
+## 0. MQTT-Broker vorbereiten
 
 Stelle sicher, dass der Stromverbrauch der Wallbox per MQTT verfügbar ist. Da das total individuell ist, kann hier keine konkrete Anleitung gegeben werden. Üblicherweise ist ioBroker, evcc oder ähnliches zu verwenden.
 
